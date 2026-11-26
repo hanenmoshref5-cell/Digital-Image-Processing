@@ -1,6 +1,5 @@
-# معالجة الصور الرقمية — تمارين (Digital Image Processing) 🖼️
-
-مجموعة تمارين في معالجة الصور الرقمية (Digital Image Processing) باستخدام Python و OpenCV، تغطي تحسين الصور (Image Enhancement) وكشف الحواف (Edge Detection).
+# معالجة الصور الرقمية (Digital Image Processing) 
+تم بناء مشروع صغير لتحسين الصور وتوضيحها باستخدام Python و OpenCV، تغطي تحسين الصور (Image Enhancement) وكشف الحواف (Edge Detection).
 
 ## التمارين المحلولة
 
